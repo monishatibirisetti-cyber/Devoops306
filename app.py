@@ -890,3 +890,4 @@ st.markdown(
     """,
     unsafe_allow_html=True
 )
+# Updated project using Git and GitHub
